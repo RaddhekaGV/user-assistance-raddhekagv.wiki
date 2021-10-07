@@ -1,3 +1,7 @@
+# Table of Contents
+1.
+
+
 # Title of my document
 
 Welcome to the user-assistance-raddhekagv wiki!
