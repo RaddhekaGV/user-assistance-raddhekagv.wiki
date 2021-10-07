@@ -12,6 +12,6 @@ Coltext| Col2text| Col3text
 
 Information type | Description | Notes
 ---| ---| ---|
-Concept| Use it to provide conceptual information, answering the question "What is this?"| Col3text
-Task | Use it to provide instructional information, answering the question "How to do this?"| Col3text
-Reference | Use it to provide additional information, such as a table with reference values, or additional information | Col3text
+Concept| Use it to provide conceptual information, answering the question "What is this?"| NA
+Task | Use it to provide instructional information, answering the question "How to do this?"| NA
+Reference | Use it to provide additional information, such as a table with reference values, or additional information | NA
